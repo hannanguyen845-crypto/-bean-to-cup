@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Bean to Cup with coffee questions and website feedback.">
+    <title>Bean to Cup | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <h1>Bean to Cup</h1>
+        <p>An Educational Coffee Guide</p>
+    </header>
+
+    <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="bean-types.html">Bean Types</a>
+        <a href="origins.html">Origins</a>
+        <a href="roast-flavor.html">Roast &amp; Flavor</a>
+        <a href="brewing-guide.html">Brewing Guide</a>
+        <a href="support.html">Support Services</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+
+    <main>
+
+        <section class="page-intro">
+            <p class="small-heading">BEAN TO CUP / LET'S CONNECT</p>
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Have a coffee question, a brewing challenge,
+                or a suggestion for our website? We would
+                love to hear from you.
+            </p>
+        </section>
+
+        <section class="contact-layout">
+
+            <aside class="contact-information">
+
+                <img src="images/coffee-hero.jpg"
+                     alt="A warm cup of coffee with latte art">
+
+                <h2>Let's Talk Coffee</h2>
+
+                <p>
+                    Whether you are new to coffee or already
+                    have a favorite brewing method, your
+                    questions and feedback are welcome.
+                </p>
+
+                <h3>What You Can Ask About</h3>
+
+                <ul>
+                    <li>Coffee bean recommendations</li>
+                    <li>Roast and flavor preferences</li>
+                    <li>Brewing methods</li>
+                    <li>Equipment care</li>
+                    <li>Website feedback</li>
+                </ul>
+
+                <a href="support.html" class="resource-link">
+                    Explore Support Services &rarr;
+                </a>
+
+            </aside>
+
+            <section class="form-card">
+
+                <h2>Send Us a Message</h2>
+
+                <p class="form-note">
+                    Fields marked with an asterisk (*) are required.
+                    Please use sample information for this demonstration.
+                </p>
+
+                <form id="contact-form" action="contact.html" method="post">
+
+                    <fieldset>
+
+                        <legend>Personal Information</legend>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="first-name">First Name *</label>
+
+                                <input type="text"
+                                       id="first-name"
+                                       name="first-name"
+                                       minlength="2"
+                                       maxlength="50"
+                                       autocomplete="given-name"
+                                       placeholder="First name"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="last-name">Last Name *</label>
+
+                                <input type="text"
+                                       id="last-name"
+                                       name="last-name"
+                                       minlength="2"
+                                       maxlength="50"
+                                       autocomplete="family-name"
+                                       placeholder="Last name"
+                                       required>
+                            </div>
+
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   autocomplete="email"
+                                   placeholder="example@email.com"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number (Optional)</label>
+
+                            <input type="tel"
+                                   id="phone"
+                                   name="phone"
+                                   autocomplete="tel"
+                                   pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                                   placeholder="123-456-7890"
+                                   aria-describedby="phone-help">
+
+                            <small id="phone-help">
+                                Please use the format 123-456-7890.
+                            </small>
+                        </div>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Location Information</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" name="city" autocomplete="address-level2" maxlength="50" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="state">State (Optional)</label>
+                                <input type="text" id="state" name="state" autocomplete="address-level1" maxlength="2" placeholder="MA">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="zip">ZIP Code *</label>
+                            <input type="text" id="zip" name="zip" autocomplete="postal-code" maxlength="10" placeholder="02115" aria-describedby="zip-help" required>
+                            <small id="zip-help">Enter a 5-digit ZIP Code or ZIP+4.</small>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+
+                        <legend>Coffee Interests</legend>
+
+                        <div class="form-group">
+                            <label for="topic">
+                                What can we help you with? *
+                            </label>
+
+                            <select id="topic" name="topic" required>
+                                <option value="">Select a topic</option>
+                                <option value="beans">Coffee Bean Types</option>
+                                <option value="origins">Coffee Origins</option>
+                                <option value="roasting">Roast and Flavor</option>
+                                <option value="brewing">Brewing Methods</option>
+                                <option value="equipment">Equipment Maintenance</option>
+                                <option value="feedback">Website Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+
+                            <p class="field-label">
+                                Your coffee experience *
+                            </p>
+
+                            <div class="choice-group">
+
+                                <label>
+                                    <input type="radio"
+                                           name="experience"
+                                           value="beginner"
+                                           required>
+                                    Beginner
+                                </label>
+
+                                <label>
+                                    <input type="radio"
+                                           name="experience"
+                                           value="intermediate">
+                                    Intermediate
+                                </label>
+
+                                <label>
+                                    <input type="radio"
+                                           name="experience"
+                                           value="experienced">
+                                    Experienced
+                                </label>
+
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+
+                            <p class="field-label">
+                                Preferred brewing methods
+                            </p>
+
+                            <div class="choice-group">
+
+                                <label>
+                                    <input type="checkbox"
+                                           name="brewing"
+                                           value="espresso">
+                                    Espresso
+                                </label>
+
+                                <label>
+                                    <input type="checkbox"
+                                           name="brewing"
+                                           value="pour-over">
+                                    Pour-over
+                                </label>
+
+                                <label>
+                                    <input type="checkbox"
+                                           name="brewing"
+                                           value="french-press">
+                                    French Press
+                                </label>
+
+                                <label>
+                                    <input type="checkbox"
+                                           name="brewing"
+                                           value="phin">
+                                    Vietnamese Phin
+                                </label>
+
+                            </div>
+                        </div>
+
+                    </fieldset>
+
+                    <fieldset>
+
+                        <legend>Your Message</legend>
+
+                        <div class="form-group">
+
+                            <label for="message">Message *</label>
+
+                            <textarea id="message"
+                                      name="message"
+                                      rows="6"
+                                      minlength="20"
+                                      maxlength="1000"
+                                      placeholder="Tell us how we can help..."
+                                      aria-describedby="message-help"
+                                      required></textarea>
+
+                            <small id="message-help">
+                                Please enter between 20 and 1,000 characters.
+                            </small>
+
+                        </div>
+
+                        <label class="consent-label">
+
+                            <input type="checkbox"
+                                   name="acknowledgment"
+                                   value="yes"
+                                   required>
+
+                            I understand that this is an educational
+                            website and a demonstration contact form. *
+
+                        </label>
+
+                    </fieldset>
+
+                    <div class="form-actions">
+
+                        <button type="submit" class="button">
+                            Submit Message
+                        </button>
+
+                        <button type="reset" class="reset-button">
+                            Clear Form
+                        </button>
+
+                    </div>
+
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+
+                    <p class="form-note">
+                        This form demonstrates HTML5 and JavaScript client-side validation.
+                        Messages are not delivered to an email address or
+                        processed by a server. Please do not enter real
+                        personal information.
+                    </p>
+
+                </form>
+
+            </section>
+
+        </section>
+
+        <aside class="closing-section">
+
+            <h2>Thank You for Exploring Bean to Cup</h2>
+
+            <p>
+                Every question is an opportunity to learn something
+                new about the world of coffee.
+            </p>
+
+            <a href="index.html" class="button">
+                Return to Home
+            </a>
+
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bean to Cup | Educational Coffee Guide</p>
+        <p>Created by Lam Ky Duyen Nguyen | ITC 2400</p>
+    </footer>
+
+    <script src="js/validation.js"></script>
+</body>
+</html>
